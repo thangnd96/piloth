@@ -27,8 +27,8 @@
       "source": {
         "source": "github",
         "repo": "thangnd96/fe-delivery",
-        "ref": "fe-delivery--v0.4.3",
-        "sha": "33c53040edc744cb1df2050e7d4c93162be2c794"
+        "ref": "fe-delivery--v0.6.0",
+        "sha": "24e7d5a9e7ced5c1e14b91e49e2d6d800e85aa47"
       },
       "category": "development",
       "homepage": "https://github.com/thangnd96/fe-delivery"
